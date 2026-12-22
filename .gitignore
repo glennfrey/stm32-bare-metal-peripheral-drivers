@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+Debug/
+Release/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# Local environments and machine-specific files
+.venv/
+.pio/
+.env
+*.local.yaml
+.DS_Store
+.vscode/
+.idea/

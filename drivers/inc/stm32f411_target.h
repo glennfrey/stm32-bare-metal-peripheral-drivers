@@ -1,0 +1,10 @@
+#ifndef STM32F411_TARGET_H
+#define STM32F411_TARGET_H
+
+#include "stm32f4xx.h"
+
+#define DRIVER_HSI_HZ   16000000u
+#define DRIVER_PCLK1_HZ DRIVER_HSI_HZ
+#define DRIVER_PCLK2_HZ DRIVER_HSI_HZ
+
+#endif
